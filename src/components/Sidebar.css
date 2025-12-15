@@ -1,0 +1,233 @@
+.sidebar {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.panel {
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.95), rgba(15, 15, 30, 0.95));
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.panel-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #00d4ff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: #00d4ff;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 6px;
+  color: #eee;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-small {
+  background: rgba(0, 212, 255, 0.2);
+  border: 1px solid #00d4ff;
+  color: #00d4ff;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.btn-small:hover {
+  background: #00d4ff;
+  color: #1a1a2e;
+  transform: scale(1.05);
+}
+
+.btn-small.danger {
+  background: rgba(255, 107, 53, 0.2);
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.btn-small.danger:hover {
+  background: #ff6b35;
+  color: #1a1a2e;
+}
+
+.btn-small.load-btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.calculate-btn {
+  background: linear-gradient(135deg, #00d4ff, #00a8cc);
+  border: none;
+  color: #1a1a2e;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  width: 100%;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.calculate-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 30px rgba(0, 212, 255, 0.5);
+}
+
+.instructions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.instructions li {
+  margin: 10px 0;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.instructions li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #00d4ff;
+}
+
+.recipe-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.recipe-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.recipe-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.recipe-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.3);
+  border-radius: 10px;
+}
+
+.recipe-item {
+  background: rgba(0, 0, 0, 0.3);
+  border-left: 4px solid #ff6b35;
+  border-radius: 5px;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+.recipe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.recipe-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #eee;
+}
+
+.recipe-date {
+  font-size: 0.85rem;
+  color: rgba(238, 238, 238, 0.5);
+  margin-bottom: 8px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px 20px;
+  color: rgba(238, 238, 238, 0.3);
+  font-size: 1rem;
+}
+
+.summary-content {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin: 8px 0;
+  background: rgba(0, 0, 0, 0.3);
+  border-left: 4px solid #ff6b35;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.summary-item:hover {
+  background: rgba(0, 0, 0, 0.5);
+  border-left-color: #00d4ff;
+  transform: translateX(5px);
+}
+
+.summary-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.summary-count {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #00d4ff;
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    position: static;
+  }
+}
