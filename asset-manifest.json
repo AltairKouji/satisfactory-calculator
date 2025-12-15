@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/satisfactory-calculator/static/css/main.3f54c01d.css",
+    "main.js": "/satisfactory-calculator/static/js/main.ed86f6db.js",
+    "index.html": "/satisfactory-calculator/index.html",
+    "main.3f54c01d.css.map": "/satisfactory-calculator/static/css/main.3f54c01d.css.map",
+    "main.ed86f6db.js.map": "/satisfactory-calculator/static/js/main.ed86f6db.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f54c01d.css",
+    "static/js/main.ed86f6db.js"
+  ]
+}
